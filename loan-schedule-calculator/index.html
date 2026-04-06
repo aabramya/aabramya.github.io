@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loan Schedule Calculator - Plan Your Finances</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <!-- primary: "",
+  green: "#00DC99",
+  red: "#FC1D5A",
+  white: "#FFF",
+  primaryIconTheme: "#FFF",
+  gray: "#999", -->
+
+  <style>
+    :root {
+      --primary-color: #1B3359;
+      --accent-color: #00DC99;
+      --text-color: #000;
+      --light-bg: #f4f7f6;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary-color), #4ca1af);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .btn-google-play img {
+      width: 200px;
+      transition: transform 0.2s;
+    }
+
+    .btn-google-play img:hover {
+      transform: scale(1.05);
+    }
+
+    .app-logo {
+      width: 100px;
+      height: 100px;
+      margin-bottom: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 50px 0;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .feature-card i {
+      font-size: 2.5rem;
+      color: var(--accent-color);
+      margin-bottom: 15px;
+    }
+
+    .screenshots {
+      background: var(--light-bg);
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .screenshot-grid {
+      display: flex;
+      /* overflow-x: auto; */
+      gap: 20px;
+      padding: 20px;
+      /* scroll-snap-type: x mandatory; */
+    }
+
+    .screenshot-grid img {
+      height: 500px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      scroll-snap-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .links a {
+      color: #bdc3c7;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <img src="./images/adaptive-icon.png" alt="App Logo" class="app-logo">
+      <h1>Loan Schedule Calculator</h1>
+      <p class="tagline">Mortgage & loan calculator with support for multiple loan configurations - easily save, manage,
+        and compare different loans.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.aabramya.loanschedulecalculator"
+        class="btn-google-play" target="_blank">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+          alt="Get it on Google Play">
+      </a>
+    </div>
+  </header>
+
+  <section class="container">
+    <div class="features">
+      <div class="feature-card">
+        <i class="fas fa-folder-open"></i>
+        <h3>Multi-Loan Management</h3>
+        <p>Save and manage multiple loan configurations - track home loans, car loans, personal loans, and more. Easily
+          switch between scenarios and compare repayment schedules side by side.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-user-check"></i>
+        <h3>User-Friendly Interface</h3>
+        <p>Clean and intuitive interface with easy navigation and controls. Enter loan details and access repayment
+          schedules quickly and effortlessly.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-table"></i>
+        <h3>Comprehensive Repayment Schedule</h3>
+        <p>Generate detailed schedules with payment amounts, current progress, and due dates throughout the loan term
+          instantly.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-save"></i>
+        <h3>Flexible Data Saving</h3>
+        <p>Save and load multiple loan schedules within the app. Maintain a complete loan portfolio with instant access
+          to all your calculations.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-plane-slash"></i>
+        <h3>Offline Functionality</h3>
+        <p>Perform calculations and access saved schedules anytime, anywhere without internet. Ensures convenience and
+          privacy regardless of your location.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-chart-pie"></i>
+        <h3>Track & Organize</h3>
+        <p>Review and manage all loan details with ease. Compare multiple loans, monitor payment progress, and stay
+          organized with your complete financial picture.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="screenshots">
+    <div class="container">
+      <h2>App Screenshots</h2>
+      <p>Simple and intuitive interface designed for everyone.</p>
+      <div class="screenshot-grid">
+        <img src="images/Phone/HomeScreen-phone.png" alt="Loan Schedule Calculator Home screen">
+        <img src="images/Phone/LoanHistoryScreen-phone.png" alt="Loan History screen">
+        <img src="images/Phone/SaveLoanScreen-phone.png" alt="Save Loan screen">
+        <img src="images/Phone/LoanScheduleScreen-phone.png" alt="Loan Schedule screen">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Armine Abramyan. All rights reserved.</p>
+      <div class="links">
+        <a href="../app-ads.txt">app-ads.txt</a>
+        <a href="#">Privacy Policy</a>
+        <a href="https://github.com/aabramya">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
